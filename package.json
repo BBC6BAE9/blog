@@ -25,15 +25,14 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && npm run build --prefix portfolio && node scripts/merge-portfolio.mjs",
-    "check": "astro check && npm run check --prefix portfolio",
+    "build": "astro build",
+    "check": "astro check",
     "release:check": "npm run check && npm run build && npm run format:check",
     "preview": "astro preview",
     "astro": "astro",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "new-post": "node scripts/new-post.mjs",
-    "dev:portfolio": "npm run dev --prefix portfolio"
+    "new-post": "node scripts/new-post.mjs"
   },
   "overrides": {
     "yaml": "^2.8.3"

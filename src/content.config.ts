@@ -38,4 +38,32 @@ const posts = defineCollection({
     }),
 });
 
-export const collections = { posts };
+const portfolio = defineCollection({
+  loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/portfolio" }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      excerpt: z.string(),
+      language: z.enum(["zh-CN", "en", "ja"]),
+      /** Stable slug shared by every language version of the same project. */
+      translationKey: z.string(),
+      role: z.string().optional(),
+      date: z.coerce.date(),
+      updatedDate: z.coerce.date().optional(),
+      tags: z.array(z.string()).default([]),
+      url: z.url().optional(),
+      repo: z.url().optional(),
+      cover: z
+        .object({
+          src: image(),
+          alt: z.string(),
+          creditName: z.string().optional(),
+          creditUrl: z.url().optional(),
+        })
+        .optional(),
+      featured: z.boolean().default(false),
+      draft: z.boolean().default(false),
+    }),
+});
+
+export const collections = { posts, portfolio };

@@ -1,0 +1,43 @@
+---
+import { getCollection } from "astro:content";
+import ProjectCard from "@/components/ProjectCard.astro";
+import SiteFooter from "@/components/SiteFooter.astro";
+import SiteHeader from "@/components/SiteHeader.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { getMessages, type Locale } from "@/i18n";
+import { visiblePosts } from "@/lib/posts";
+import { visibleProjects } from "@/lib/portfolio";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = getMessages(locale).portfolio;
+const allPosts = visiblePosts(await getCollection("posts"), locale);
+const projects = visibleProjects(await getCollection("portfolio"), locale);
+---
+
+<BaseLayout locale={locale} title={copy.title} description={copy.description}>
+  <SiteHeader posts={allPosts} locale={locale} />
+  <main id="content" class="outer">
+    <div class="canvas">
+      <header class="pagehead">
+        <p class="eyebrow">{copy.eyebrow}</p>
+        <h1 class="pagehead-title">{copy.title}</h1>
+        <p class="pagehead-description">
+          {projects.length > 0 ? copy.summary(projects.length) : copy.empty}
+        </p>
+      </header>
+
+      {
+        projects.length > 0 && (
+          <div class="feed">
+            {projects.map((project) => <ProjectCard project={project} locale={locale} />)}
+          </div>
+        )
+      }
+    </div>
+  </main>
+  <SiteFooter locale={locale} />
+</BaseLayout>

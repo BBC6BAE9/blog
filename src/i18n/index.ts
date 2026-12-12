@@ -102,6 +102,18 @@ export const messages = {
       older: "较早文章",
       page: (current: number, last: number) => `第 ${current} / ${last} 页`,
     },
+    portfolio: {
+      eyebrow: "作品集",
+      title: "作品集",
+      description: "Hong Huang 参与和打造的产品与项目记录。",
+      summary: (count: number) => `共 ${count} 个项目，按时间倒序排列。`,
+      empty: "新项目正在整理中。",
+      navigation: "项目导航",
+      previous: "上一个项目",
+      next: "下一个项目",
+      visitLive: "访问项目",
+      viewSource: "查看源码",
+    },
     category: {
       eyebrow: "文章分类",
       archiveEyebrow: "归档",
@@ -270,6 +282,18 @@ export const messages = {
       newer: "Newer posts",
       older: "Older posts",
       page: (current: number, last: number) => `Page ${current} of ${last}`,
+    },
+    portfolio: {
+      eyebrow: "Portfolio",
+      title: "Portfolio",
+      description: "Selected products and engineering projects by Hong Huang.",
+      summary: (count: number) => `${count} ${count === 1 ? "project" : "projects"}, newest first.`,
+      empty: "New projects are on the way.",
+      navigation: "Project navigation",
+      previous: "Previous project",
+      next: "Next project",
+      visitLive: "Visit live",
+      viewSource: "View source",
     },
     category: {
       eyebrow: "Category",
@@ -446,6 +470,18 @@ export const messages = {
       older: "古い記事",
       page: (current: number, last: number) => `${current} / ${last}ページ`,
     },
+    portfolio: {
+      eyebrow: "ポートフォリオ",
+      title: "ポートフォリオ",
+      description: "Hong Huang が手がけたプロダクトとプロジェクトの記録。",
+      summary: (count: number) => `${count}件のプロジェクトを新しい順に掲載しています。`,
+      empty: "新しいプロジェクトを準備しています。",
+      navigation: "プロジェクトナビゲーション",
+      previous: "前のプロジェクト",
+      next: "次のプロジェクト",
+      visitLive: "サイトを見る",
+      viewSource: "ソースを見る",
+    },
     category: {
       eyebrow: "カテゴリー",
       archiveEyebrow: "アーカイブ",
@@ -567,10 +603,6 @@ export const localizedPath = (locale: Locale, pathname: string): string => {
 
   const [rawPath, suffix = ""] = pathname.split(/(?=[?#])/u, 2);
   const path = stripLocalePrefix(rawPath.startsWith("/") ? rawPath : `/${rawPath}`);
-
-  // The portfolio is a separately built English-only site and keeps its
-  // existing public URL in both blog locales.
-  if (path === "/portfolio" || path.startsWith("/portfolio/")) return `${path}${suffix}`;
 
   const localized = locale === defaultLocale ? path : `/${locale}${path === "/" ? "/" : path}`;
   return `${localized}${suffix}`;

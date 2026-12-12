@@ -890,8 +890,17 @@
 }
 
 @media (max-width: 380px) {
-  .site-header.outer { padding-inline: 16px; }
-  .site-header .inner { gap: 0.5rem; }
-  .site-header .wordmark { font-size: 0.95rem; }
-  .site-header .icon-btn { width: 2rem; height: 2rem; }
+  .site-header.outer {
+    padding-inline: 16px;
+  }
+  .site-header .inner {
+    gap: 0.5rem;
+  }
+  .site-header .wordmark {
+    font-size: 0.95rem;
+  }
+  .site-header .icon-btn {
+    width: 2rem;
+    height: 2rem;
+  }
 }

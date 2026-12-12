@@ -1,0 +1,22 @@
+---
+import { getCollection } from "astro:content";
+import ProjectPage from "@/views/ProjectPage.astro";
+import { projectSlug, visibleProjects, type Project } from "@/lib/portfolio";
+
+export async function getStaticPaths() {
+  const allProjects = visibleProjects(await getCollection("portfolio"), "en");
+  return allProjects.map((project) => ({
+    params: { slug: projectSlug(project) },
+    props: { project, allProjects },
+  }));
+}
+
+interface Props {
+  project: Project;
+  allProjects: Project[];
+}
+
+const { project, allProjects } = Astro.props;
+---
+
+<ProjectPage project={project} allProjects={allProjects} locale="en" />

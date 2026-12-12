@@ -23,7 +23,7 @@ const copy = getMessages(locale);
 const currentPath = Astro.url.pathname;
 const posts = visiblePosts(Astro.props.posts, locale);
 const navigation = [
-  { label: copy.nav.portfolio, href: "/portfolio/" },
+  { label: copy.nav.portfolio, href: localizedPath(locale, "/portfolio/") },
   { label: copy.nav.posts, href: localizedPath(locale, "/posts/") },
   { label: copy.nav.categories, href: localizedPath(locale, "/categories/") },
   { label: copy.nav.about, href: localizedPath(locale, "/about/") },
