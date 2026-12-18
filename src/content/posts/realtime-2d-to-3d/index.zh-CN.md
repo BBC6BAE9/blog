@@ -12,6 +12,14 @@ featured: true
 draft: false
 ---
 
+![在空间视频播放器中呈现立体出屏效果的 2D 转 3D 示意图](./3d.png)
+
+<p>
+  <a href="https://apps.apple.com/cn/app/buno/id6502262157" target="_blank" rel="noreferrer" style="display: inline-block;">
+    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1716422400" alt="Download Buno on the App Store" style="width: 180px; height: 60px; vertical-align: middle; object-fit: contain;" />
+  </a>
+</p>
+
 一张普通照片能否在 Vision Pro 中呈现出立体感？如果输入变成视频播放器中的画面，这套方法又能否在播放过程中实时运行？
 
 这些问题促成了我的 StereoImaging 实验。它的基本流程很直接：**估算图像的相对深度，据此合成两个略有差异的视图，再分别向左右眼显示对应的视图。**

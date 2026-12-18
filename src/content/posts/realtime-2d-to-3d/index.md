@@ -12,6 +12,14 @@ featured: true
 draft: false
 ---
 
+![Illustration of a 2D-to-3D stereoscopic pop-out effect in a spatial video player](./3d.png)
+
+<p>
+  <a href="https://apps.apple.com/cn/app/buno/id6502262157" target="_blank" rel="noreferrer" style="display: inline-block;">
+    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1716422400" alt="Download Buno on the App Store" style="width: 180px; height: 60px; vertical-align: middle; object-fit: contain;" />
+  </a>
+</p>
+
 Can an ordinary photograph feel three-dimensional on Vision Pro? And if the input is a frame from a video player, can the same approach work during playback?
 
 These questions led to my StereoImaging experiment. The basic pipeline is straightforward: **estimate the relative depth of an image, use it to synthesize two slightly different views, and display one view to each eye.**

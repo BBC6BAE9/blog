@@ -12,6 +12,14 @@ featured: true
 draft: false
 ---
 
+![空間ビデオプレーヤーで立体的な飛び出し効果を示す 2D から 3D への変換イメージ](./3d.png)
+
+<p>
+  <a href="https://apps.apple.com/cn/app/buno/id6502262157" target="_blank" rel="noreferrer" style="display: inline-block;">
+    <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1716422400" alt="Download Buno on the App Store" style="width: 180px; height: 60px; vertical-align: middle; object-fit: contain;" />
+  </a>
+</p>
+
 普通の写真を Vision Pro で立体的に見せることはできるでしょうか。入力が動画プレーヤーの一フレームなら、同じ方法を再生中に使えるでしょうか。
 
 この疑問から StereoImaging の実験を始めました。基本的な流れはシンプルです。**画像の相対的な深度を推定し、その情報からわずかに異なる二つのビューを合成して、左右の目に一つずつ表示します。**
