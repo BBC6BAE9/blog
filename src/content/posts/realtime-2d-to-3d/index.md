@@ -12,7 +12,12 @@ featured: true
 draft: false
 ---
 
-![Illustration of a 2D-to-3D stereoscopic pop-out effect in a spatial video player](./3d.png)
+<figure style="margin: 0 0 1.25rem;">
+  <video autoplay loop muted playsinline controls preload="metadata" poster="/media/stereo-imaging/demo-poster.jpg" width="1920" height="1080" aria-label="Real-time 2D to 3D stereoscopic playback demo video" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:12px;">
+    <source src="/media/stereo-imaging/demo.mp4" type="video/mp4">
+    <a href="/media/stereo-imaging/demo.mp4">Download demo video.</a>
+  </video>
+</figure>
 
 <p>
   <a href="https://apps.apple.com/cn/app/buno/id6502262157" target="_blank" rel="noreferrer" style="display: inline-block;">

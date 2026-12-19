@@ -12,7 +12,12 @@ featured: true
 draft: false
 ---
 
-![在空间视频播放器中呈现立体出屏效果的 2D 转 3D 示意图](./3d.png)
+<figure style="margin: 0 0 1.25rem;">
+  <video autoplay loop muted playsinline controls preload="metadata" poster="/media/stereo-imaging/demo-poster.jpg" width="1920" height="1080" aria-label="实时 2D 转 3D 立体播放效果演示视频" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:12px;">
+    <source src="/media/stereo-imaging/demo.mp4" type="video/mp4">
+    <a href="/media/stereo-imaging/demo.mp4">下载演示视频。</a>
+  </video>
+</figure>
 
 <p>
   <a href="https://apps.apple.com/cn/app/buno/id6502262157" target="_blank" rel="noreferrer" style="display: inline-block;">

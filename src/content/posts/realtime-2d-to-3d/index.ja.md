@@ -12,7 +12,12 @@ featured: true
 draft: false
 ---
 
-![空間ビデオプレーヤーで立体的な飛び出し効果を示す 2D から 3D への変換イメージ](./3d.png)
+<figure style="margin: 0 0 1.25rem;">
+  <video autoplay loop muted playsinline controls preload="metadata" poster="/media/stereo-imaging/demo-poster.jpg" width="1920" height="1080" aria-label="リアルタイム 2D から 3D へのステレオ再生デモ動画" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:12px;">
+    <source src="/media/stereo-imaging/demo.mp4" type="video/mp4">
+    <a href="/media/stereo-imaging/demo.mp4">デモ動画をダウンロード。</a>
+  </video>
+</figure>
 
 <p>
   <a href="https://apps.apple.com/cn/app/buno/id6502262157" target="_blank" rel="noreferrer" style="display: inline-block;">
