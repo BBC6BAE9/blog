@@ -149,9 +149,24 @@ Keeping these stages separate—the original image, its depth map, the two synth
 
 ## References
 
+### Platform Documentation & Models
+
 - [Apple: Core ML Models](https://developer.apple.com/machine-learning/models/)
 - [Apple: Displaying a stereoscopic image in visionOS](https://developer.apple.com/documentation/visionOS/displaying-a-stereoscopic-image-in-visionos)
 - [Apple: Depth Anything V2 Small for Core ML](https://huggingface.co/apple/coreml-depth-anything-v2-small)
 - [Depth Anything V2: project page and video notes](https://depth-anything-v2.github.io/)
 - [Depth Anything V2: source and model documentation](https://github.com/DepthAnything/Depth-Anything-V2)
-- [Depth Anything V2 paper](https://arxiv.org/abs/2406.09414)
+
+### Stereoscopic Perception & Depth Estimation Papers
+
+- [**The zone of comfort: Predicting visual discomfort with stereo displays**](https://doi.org/10.1167/11.8.11) — Foundational work on the human comfort zone and vergence-accommodation conflict (VAC). Takashi Shibata, Joohwan Kim, David M. Hoffman, Martin S. Banks (UC Berkeley), _Journal of Vision_ 2011, 11(8):11.
+- [**Nonlinear Disparity Mapping for Stereoscopic 3D**](https://doi.org/10.1145/1778765.1778812) — Nonlinear disparity remapping and adaptation across screen sizes. Manuel Lang, Alexander Hornung, Oliver Wang, Steven Poulakos, Aljoscha Smolic, Markus Gross (ETH Zurich & Disney Research), _ACM SIGGRAPH 2010_ (ACM TOG Vol. 29, No. 4).
+- [**A Perceptual Model for Disparity**](https://doi.org/10.1145/2010324.1964991) — Spatial-frequency perceptual model for disparity and local stereo enhancement. Piotr Didyk, Tobias Ritschel, Elmar Eisemann, Karol Myszkowski, Hans-Peter Seidel (MPI Informatik), _ACM SIGGRAPH 2011_ (ACM TOG Vol. 30, No. 4).
+- [**A Luminance-Contrast-Aware Disparity Model and Applications**](https://doi.org/10.1145/2366145.2366203) — Follow-up work on luminance-contrast-aware disparity optimization. Piotr Didyk, Tobias Ritschel, Elmar Eisemann, Karol Myszkowski, Hans-Peter Seidel, _ACM SIGGRAPH Asia 2012_ (ACM TOG Vol. 31, No. 6).
+- [**Depth Anything V2**](https://arxiv.org/abs/2406.09414) — On-device monocular depth estimation model used for real-time inference. Lihe Yang, Bingyi Kang, Zilong Huang, Zhen Zhao, Xiaogang Xu, Jiashi Feng, Hengshuang Zhao (HKU & TikTok), _NeurIPS 2024_.
+
+### Hollywood 3D Cinema Practice & Standards
+
+- [**Stereoscopy and the Human Visual System**](https://doi.org/10.5594/j18173) — Stereoscopic vision and large-screen viewing comfort guidelines for cinema. Martin S. Banks, Jenny C. A. Read, Robert S. Allison, Simon J. Watt, _SMPTE Motion Imaging Journal_ 2012.
+- [**3D Movie Making: Stereoscopic Digital Cinema from Script to Screen**](https://doi.org/10.4324/9780080951546) — Classic Hollywood 3D production reference covering depth scripting, large-screen disparity budgets, and convergence control. Bernard Mendiburu, Focal Press, 2009, ISBN 978-0240811728.
+- [**The Dynamic Floating Window – a new creative tool for 3D movies**](https://doi.org/10.1117/12.872665) — Dynamic floating window technique widely used in Hollywood to prevent frame-edge window violations and pop-out discomfort (popularized by Pixar’s Bob Whitehill and DreamWorks’ Phil McNally in _Up_, _Toy Story 3_, and _How to Train Your Dragon_). Brian R. Gardner, _Proc. SPIE 7863, Stereoscopic Displays and Applications XXII_ (2011).

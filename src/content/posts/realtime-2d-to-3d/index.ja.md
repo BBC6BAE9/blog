@@ -149,9 +149,24 @@ visionOS では、シェーダーグラフの `Camera Index Switch` ノードを
 
 ## 参考資料
 
+### プラットフォーム資料とモデル
+
 - [Apple：Core ML Models](https://developer.apple.com/machine-learning/models/)
 - [Apple：visionOS でステレオ画像を表示する](https://developer.apple.com/documentation/visionOS/displaying-a-stereoscopic-image-in-visionos)
 - [Apple：Core ML 向け Depth Anything V2 Small](https://huggingface.co/apple/coreml-depth-anything-v2-small)
 - [Depth Anything V2：プロジェクトページと動画に関する説明](https://depth-anything-v2.github.io/)
 - [Depth Anything V2：ソースコードとモデル資料](https://github.com/DepthAnything/Depth-Anything-V2)
-- [Depth Anything V2 論文](https://arxiv.org/abs/2406.09414)
+
+### 立体視知覚・深度推定に関する論文
+
+- [**The zone of comfort: Predicting visual discomfort with stereo displays**](https://doi.org/10.1167/11.8.11) — 人間の快適領域と輻輳・調節矛盾（VAC）理論の基盤。Takashi Shibata, Joohwan Kim, David M. Hoffman, Martin S. Banks（UC Berkeley）、_Journal of Vision_ 2011, 11(8):11。
+- [**Nonlinear Disparity Mapping for Stereoscopic 3D**](https://doi.org/10.1145/1778765.1778812) — 非線形視差リマッピングと各種画面サイズへの適応。Manuel Lang, Alexander Hornung, Oliver Wang, Steven Poulakos, Aljoscha Smolic, Markus Gross（ETH Zurich & Disney Research）、_ACM SIGGRAPH 2010_（ACM TOG Vol. 29, No. 4）。
+- [**A Perceptual Model for Disparity**](https://doi.org/10.1145/2010324.1964991) — 視差の空間周波数知覚モデルと局所立体感強調の理論。Piotr Didyk, Tobias Ritschel, Elmar Eisemann, Karol Myszkowski, Hans-Peter Seidel（MPI Informatik）、_ACM SIGGRAPH 2011_（ACM TOG Vol. 30, No. 4）。
+- [**A Luminance-Contrast-Aware Disparity Model and Applications**](https://doi.org/10.1145/2366145.2366203) — 輝度コントラストを考慮した視差最適化の続編。Piotr Didyk, Tobias Ritschel, Elmar Eisemann, Karol Myszkowski, Hans-Peter Seidel、_ACM SIGGRAPH Asia 2012_（ACM TOG Vol. 31, No. 6）。
+- [**Depth Anything V2**](https://arxiv.org/abs/2406.09414) — リアルタイム・オンデバイス単眼深度推定モデル。Lihe Yang, Bingyi Kang, Zilong Huang, Zhen Zhao, Xiaogang Xu, Jiashi Feng, Hengshuang Zhao（HKU & TikTok）、_NeurIPS 2024_。
+
+### ハリウッド 3D 映画制作の実践と標準
+
+- [**Stereoscopy and the Human Visual System**](https://doi.org/10.5594/j18173) — 映画業界向けの立体視と大スクリーン快適視聴ガイドライン。Martin S. Banks, Jenny C. A. Read, Robert S. Allison, Simon J. Watt、_SMPTE Motion Imaging Journal_ 2012。
+- [**3D Movie Making: Stereoscopic Digital Cinema from Script to Screen**](https://doi.org/10.4324/9780080951546) — ハリウッド 3D 制作の定番書。デプススクリプティング、大画面向け視差バジェット、輻輳制御を体系化。Bernard Mendiburu、Focal Press, 2009、ISBN 978-0240811728。
+- [**The Dynamic Floating Window – a new creative tool for 3D movies**](https://doi.org/10.1117/12.872665) — 画面端のウィンドウ破綻や飛び出し時の不快感を防ぐ「ダイナミック・フローティング・ウィンドウ」手法（Pixar の Bob Whitehill や DreamWorks の Phil McNally が『カールじいさんの空飛ぶ家』『トイ・ストーリー 3』『ヒックとドラゴン』で普及）。Brian R. Gardner、_Proc. SPIE 7863, Stereoscopic Displays and Applications XXII_ (2011)。

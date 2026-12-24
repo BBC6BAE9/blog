@@ -149,9 +149,24 @@ x_right   = x - disparity / 2
 
 ## 参考资料
 
+### 平台文档与模型
+
 - [Apple：Core ML 模型](https://developer.apple.com/machine-learning/models/)
 - [Apple：在 visionOS 中显示立体图像](https://developer.apple.com/documentation/visionOS/displaying-a-stereoscopic-image-in-visionos)
 - [Apple：适用于 Core ML 的 Depth Anything V2 Small](https://huggingface.co/apple/coreml-depth-anything-v2-small)
 - [Depth Anything V2：项目主页和视频说明](https://depth-anything-v2.github.io/)
 - [Depth Anything V2：源代码和模型文档](https://github.com/DepthAnything/Depth-Anything-V2)
-- [Depth Anything V2 论文](https://arxiv.org/abs/2406.09414)
+
+### 立体视觉感知与深度估计论文
+
+- [**The zone of comfort: Predicting visual discomfort with stereo displays**](https://doi.org/10.1167/11.8.11) — 人眼舒适区与 VAC（辐辏-调节冲突）理论奠基。Takashi Shibata, Joohwan Kim, David M. Hoffman, Martin S. Banks（UC Berkeley），_Journal of Vision_ 2011, 11(8):11。
+- [**Nonlinear Disparity Mapping for Stereoscopic 3D**](https://doi.org/10.1145/1778765.1778812) — 非线性视差重映射与不同屏幕尺寸适配。Manuel Lang, Alexander Hornung, Oliver Wang, Steven Poulakos, Aljoscha Smolic, Markus Gross（ETH Zurich & Disney Research），_ACM SIGGRAPH 2010_（ACM TOG Vol. 29, No. 4）。
+- [**A Perceptual Model for Disparity**](https://doi.org/10.1145/2010324.1964991) — 视差空间频率感知模型与局部立体感增强理论。Piotr Didyk, Tobias Ritschel, Elmar Eisemann, Karol Myszkowski, Hans-Peter Seidel（MPI Informatik），_ACM SIGGRAPH 2011_（ACM TOG Vol. 30, No. 4）。
+- [**A Luminance-Contrast-Aware Disparity Model and Applications**](https://doi.org/10.1145/2366145.2366203) — 亮度对比度感知的视差优化续作。Piotr Didyk, Tobias Ritschel, Elmar Eisemann, Karol Myszkowski, Hans-Peter Seidel，_ACM SIGGRAPH Asia 2012_（ACM TOG Vol. 31, No. 6）。
+- [**Depth Anything V2**](https://arxiv.org/abs/2406.09414) — 实时端侧单目深度推理模型。Lihe Yang, Bingyi Kang, Zilong Huang, Zhen Zhao, Xiaogang Xu, Jiashi Feng, Hengshuang Zhao（HKU & TikTok），_NeurIPS 2024_。
+
+### 好莱坞 3D 电影工业实践与标准
+
+- [**Stereoscopy and the Human Visual System**](https://doi.org/10.5594/j18173) — 面向电影工业的立体视觉与大银幕舒适规范。Martin S. Banks, Jenny C. A. Read, Robert S. Allison, Simon J. Watt，_SMPTE Motion Imaging Journal_ 2012（电影电视工程师协会官方期刊）。
+- [**3D Movie Making: Stereoscopic Digital Cinema from Script to Screen**](https://doi.org/10.4324/9780080951546) — 好莱坞 3D 制作经典指南，涵盖景深脚本（Depth Scripting）、大银幕视差预算与会聚控制。Bernard Mendiburu，Focal Press, 2009，ISBN 978-0240811728。
+- [**The Dynamic Floating Window – a new creative tool for 3D movies**](https://doi.org/10.1117/12.872665) — 好莱坞广泛使用的“动态浮动窗口”技术，用于解决边缘破窗与出屏不适（Pixar 的 Bob Whitehill 与 DreamWorks 的 Phil McNally 也在《飞屋环游记》《玩具总动员 3》《驯龙高手》中普及了这套手法）。Brian R. Gardner，_Proc. SPIE 7863, Stereoscopic Displays and Applications XXII_ (2011)。
