@@ -75,6 +75,7 @@ const fontFaces = [
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
     <link rel="icon" type="image/svg+xml" href={withBase("/favicon.svg")} />
+    <link rel="apple-touch-icon" href={withBase("/apple-touch-icon.png")} />
     <link rel="canonical" href={canonical} />
     {alternateUrls.map((alternate) => (
       <link rel="alternate" hreflang={localeMeta[alternate.locale].htmlLang} href={alternate.href} />

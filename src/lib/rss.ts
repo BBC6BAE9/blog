@@ -57,6 +57,7 @@ export const createRssResponse = async (locale: Locale) => {
 
   const channelUrl = new URL(localizedPath(locale, "/"), siteConfig.siteUrl).toString();
   const selfUrl = new URL(localizedPath(locale, "/rss.xml"), siteConfig.siteUrl).toString();
+  const iconUrl = new URL("/apple-touch-icon.png", siteConfig.siteUrl).toString();
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
@@ -65,6 +66,11 @@ export const createRssResponse = async (locale: Locale) => {
   <atom:link href="${escapeXml(selfUrl)}" rel="self" type="application/rss+xml" />
   <description>${escapeXml(copy.site.description)}</description>
   <language>${escapeXml(localeMeta[locale].htmlLang)}</language>
+  <image>
+    <url>${escapeXml(iconUrl)}</url>
+    <title>${escapeXml(siteConfig.name)}</title>
+    <link>${channelUrl}</link>
+  </image>
 ${items}
 </channel>
 </rss>`;
